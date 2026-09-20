@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bli medlemm - Oslo Lacrosse</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header class="main-header">
+        <div class="logo-container">
+            <a href="Index.html"><img src="Logo.png" alt="Logo" class="nav-logo"></a>
+        </div>
+        <nav class="topnav">
+            <a href="Index.html">HJEM</a>
+            <a href="Nyheter.html">NYHETER</a>
+            <a href="kontakt.html">KONTAKT</a>
+            <a href="galleri.html">GALLERI</a>
+            <a href="treningsplan.html">TRENINGSPLAN</a>
+            <a class="active" href="bli_medlemm.html">BLI MEDLEMM</a>
+        </nav>
+    </header>
+
+    
+    <div class="membership-container">
+        <h1>Bli medlem i Oslo Lacrosse</h1>
+        <p>Fyll ut skjemaet nedenforเพื่อ melde deg inn i klubben vår. Vi gleder oss til å få deg med på laget!</p>
+
+        <form class="membership-form">
+            
+            
+            <div class="form-group">
+                <label for="firstname">Fornavn: *</label>
+                <input type="text" id="firstname" name="firstname" required>
+            </div>
+
+           
+            <div class="form-group">
+                <label for="lastname">Etternavn: *</label>
+                <input type="text" id="lastname" name="lastname" required>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="birthdate">Fødselsdato: *</label>
+                <input type="date" id="birthdate" name="birthdate" required>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="address">Adresse: *</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="membership-type">Medlemstype : *</label>
+                <select id="membership-type" name="membership-type" required>
+                    <option value="">-- Velg medlemskap --</option>
+                    <option value="spiller">Aktiv spiller / Treningsdeltaker </option>
+                    <option value="supporter">Støttemedlem / Supporter </option>
+                    <option value="junior">Junior medlem </option>
+                </select>
+            </div>
+
+            
+            <div class="form-group-checkbox">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">Jeg godtar klubbens retningslinjer og vilkår.*</label>
+            </div>
+
+            
+            <button type="submit" class="submit-btn">Send inn innmelding</button>
+
+        </form>
+    </div>
+
+    
+    <footer class="footer">
+    <div class="social-icons">
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://tiktok.com" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+    </div>
+    <p>&copy; 2026 Oslo Lacrosse Klubb. Alle rettigheter reservert.</p>
+</footer>
+
+</body>
+</html>
